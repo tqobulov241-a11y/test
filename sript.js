@@ -1,0 +1,1 @@
+console.log("Portfoliyomiz va Git mashqlarimiz muvaffaqiyatli ishga tushdi!");
